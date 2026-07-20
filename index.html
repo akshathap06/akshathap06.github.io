@@ -120,9 +120,9 @@
             </div>
             <span class="timeline-role">Software Engineering Intern &middot; Cape Canaveral, FL</span>
             <ul>
-              <li>Built secure Python/SQL data systems supporting AI/ML analytics for mission-critical federal projects, improving data reliability by 30%</li>
-              <li>Engineered AI monitoring dashboards tracking 800+ remote data streams with anomaly detection, reducing manual review time by 25%</li>
-              <li>Developed backend features for a distributed telehealth platform connecting 1,200+ rural users, optimizing data workflows for low-bandwidth environments</li>
+              <li>Built cloud and enterprise automation tools supporting aerospace mission operations and commercial launch programs</li>
+              <li>Implemented a secure AWS DataSync pipeline for mission-support files, improving transfer reliability, traceability, and operational readiness</li>
+              <li>Produced technical feature reports and implementation documentation used to review and prioritize system improvements</li>
             </ul>
           </div>
         </div>
@@ -185,15 +185,15 @@
           <div class="featured-text">
             <h3>Low-Latency Trading Engine Simulator</h3>
             <p class="featured-subtitle">C++20 &middot; Lock-Free Systems &middot; Nanosecond Benchmarking</p>
-            <p>A full-pipeline trading engine simulator modeled after real exchange infrastructure. Features lock-free SPSC ring buffers with atomic acquire-release synchronization, real-time market data ingestion and normalization, event-driven strategy execution, simulated order routing with risk checks, and comprehensive latency profiling.</p>
+            <p>A C++20 research simulator for moving ordered events through market-data, strategy, and execution stages. It uses a bounded SPSC ring buffer, acquire-release memory ordering, simulated fills and P&amp;L, and latency-distribution reporting.</p>
             <div class="featured-highlights">
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Lock-free SPSC ring buffer with cache-line padding &amp; power-of-two bitmask indexing</span>
+                <span>Bounded SPSC ring buffer with explicit acquire-release memory ordering</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Market data feed simulator with realistic financial event models (bid/ask/trade)</span>
+                <span>Deterministic market-event generator with ordered sequence validation</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
@@ -201,15 +201,15 @@
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Order management system with position limits, kill switch, and execution sim</span>
+                <span>Simulated execution with position, realized P&amp;L, and unrealized P&amp;L tracking</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Nanosecond-resolution benchmarking with P50/P95/P99/P999 latency histograms</span>
+                <span>Nanosecond-resolution timing with P50/P95/P99 latency and histograms</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Architecture comparison: lock-free vs. mutex-based queues under load</span>
+                <span>Capacity and event-load sweeps with machine-readable CSV/JSON results</span>
               </div>
             </div>
             <div class="featured-tags">
@@ -218,10 +218,10 @@
               <span class="tag">Lock-Free Queues</span>
               <span class="tag">CMake</span>
               <span class="tag">Memory Ordering</span>
-              <span class="tag">Cache-Line Optimization</span>
+              <span class="tag">Concurrency</span>
             </div>
             <div class="featured-links">
-              <a href="https://github.com/akshathap06" target="_blank" rel="noopener" class="btn">View on GitHub &nearr;</a>
+              <a href="https://github.com/akshathap06/Low-Latency-Trading-Simulator" target="_blank" rel="noopener" class="btn">View on GitHub &nearr;</a>
             </div>
           </div>
           <div class="featured-visual">
@@ -308,39 +308,38 @@
         <div class="project-card reveal">
           <div class="project-card-top">
             <span class="project-type">Full-Stack</span>
-            <a href="https://github.com/akshathap06" target="_blank" rel="noopener" aria-label="GitHub" class="project-link-icon">
+            <a href="https://github.com/akshathap06/Pickup" target="_blank" rel="noopener" aria-label="GitHub" class="project-link-icon">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
             </a>
           </div>
           <h3>PICKUP</h3>
           <p class="project-subtitle">Subscription-Based Ride Share Service</p>
-          <p>Real-time ride-sharing platform with Redis geospatial indexing for O(log n) nearest-driver matching, OSRM routing for live ETA, PostgreSQL row-level locking for concurrent-safe ride lifecycle, and WebSocket GPS streaming every 2&ndash;3 seconds.</p>
+          <p>Expo and React Native mobile prototype exploring rider/driver workflows, Supabase authentication and realtime ride state, server-side pricing functions, location updates, and subscription-gated driver access.</p>
           <div class="project-tags">
-            <span class="tag">React</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">Socket.io</span>
-            <span class="tag">Redis</span>
+            <span class="tag">React Native</span>
+            <span class="tag">Expo</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Supabase</span>
             <span class="tag">PostgreSQL</span>
-            <span class="tag">Docker</span>
           </div>
         </div>
 
         <div class="project-card reveal">
           <div class="project-card-top">
             <span class="project-type">Quantitative</span>
-            <a href="https://github.com/akshathap06/StockAnalyzer" target="_blank" rel="noopener" aria-label="GitHub" class="project-link-icon">
+            <a href="https://github.com/akshathap06/RobinhoodTradingEngine" target="_blank" rel="noopener" aria-label="GitHub" class="project-link-icon">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
             </a>
           </div>
-          <h3>Stock Trading Analyzer</h3>
-          <p class="project-subtitle">Real-Time Quantitative Analysis Platform</p>
-          <p>GPT-4-powered stock analysis platform aggregating live market data, sentiment, and technical indicators from Finnhub, SEC EDGAR, and Polygon APIs. FastAPI backend with TypeScript frontend for automated SEC scraping, dynamic charts, and sub-second backtesting.</p>
+          <h3>Robinhood Trading Engine</h3>
+          <p class="project-subtitle">AI-Assisted Trading Research System</p>
+          <p>Local FastAPI and React system combining agent orchestration, deterministic technical analysis, optional ML trade selection, journaling, and a risk guard that gates an explicitly disabled-by-default execution path.</p>
           <div class="project-tags">
             <span class="tag">Python</span>
             <span class="tag">FastAPI</span>
             <span class="tag">TypeScript</span>
-            <span class="tag">GPT-4</span>
-            <span class="tag">Finnhub API</span>
+            <span class="tag">AI Agents</span>
+            <span class="tag">Risk Controls</span>
             <span class="tag">React</span>
           </div>
         </div>
