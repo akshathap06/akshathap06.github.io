@@ -56,7 +56,7 @@
         <span class="dot">&middot;</span>
         <span>CS &amp; Applied Math</span>
         <span class="dot">&middot;</span>
-        <span>FSU &rsquo;27</span>
+        <span>FSU &rsquo;28</span>
       </div>
       <p class="hero-tagline">Building high-performance systems at the intersection of AI, finance, and low-latency engineering.</p>
     </div>
@@ -76,8 +76,8 @@
       </div>
       <div class="about-grid">
         <div class="about-text reveal">
-          <p>I'm a Computer Science and Applied Mathematics student at Florida State University, focused on systems programming, quantitative finance, and AI engineering. I build software that needs to be fast, reliable, and intelligent&mdash;from lock-free data structures in C++ to LLM-powered agents serving Fortune 500 clients.</p>
-          <p>Currently engineering data systems for federal projects at ASRC and leading development of a real-time ride-sharing platform. Previously deployed AI agents at Sorba AI that drove ~$2.1M in annual savings for enterprise IoT operations.</p>
+          <p>I'm a Computer Science and Applied Mathematics student at Florida State University, focused on systems programming, quantitative finance, and AI engineering. I build software that needs to be fast, reliable, and intelligent&mdash;from lock-free ring buffers in C++20 to LLM agents running diagnostic workflows for Coca-Cola and Johnson &amp; Johnson.</p>
+          <p>Most recently I built data-migration and benchmarking tools at ASRC for U.S. Space Force SpaceX Starship mission support. Before that I built ETL and telemetry pipelines at Johnson &amp; Johnson, and LLM agents with Model Context Protocol tools at Sorba AI. I also founded MusiStash, an artist intelligence platform with 5.5K+ users.</p>
           <p class="about-highlight">E-Board member of Code Education Club&mdash;leading LeetCode workshops on data structures and algorithms, and deploying ML models for real-world healthcare optimization.</p>
         </div>
         <div class="about-details reveal">
@@ -115,14 +115,14 @@
           </div>
           <div class="timeline-content">
             <div class="timeline-header">
-              <h3>ASRC &ndash; General Informatics</h3>
+              <h3>ASRC &ndash; U.S. Space Force, SpaceX Starship Mission Support</h3>
               <span class="timeline-badge">Internship</span>
             </div>
             <span class="timeline-role">Software Engineering Intern &middot; Cape Canaveral, FL</span>
             <ul>
-              <li>Built secure Python/SQL data systems supporting AI/ML analytics for mission-critical federal projects, improving data reliability by 30%</li>
-              <li>Engineered AI monitoring dashboards tracking 800+ remote data streams with anomaly detection, reducing manual review time by 25%</li>
-              <li>Developed backend features for a distributed telehealth platform connecting 1,200+ rural users, optimizing data workflows for low-bandwidth environments</li>
+              <li>Cut data migration time by 65% across 250+ GB of on-premises file shares with an AWS DataSync-to-S3 pipeline using incremental sync and Python integrity checks on every file before cutover</li>
+              <li>Raised file-transfer throughput by 32% with a multithreaded C++ benchmark that measured file I/O, memory use, and network latency across 24 workload configurations</li>
+              <li>Eliminated 40 hours of manual work per month and cut form processing time by 85% with Python automation that fills three standardized Air Force forms from JSON, renders them to PDF, and routes them through conditional approvals</li>
             </ul>
           </div>
         </div>
@@ -137,11 +137,11 @@
               <h3>Johnson &amp; Johnson</h3>
               <span class="timeline-badge">Internship</span>
             </div>
-            <span class="timeline-role">Data Science Intern &middot; Philadelphia (Remote)</span>
+            <span class="timeline-role">Data Science Intern &middot; Philadelphia, PA</span>
             <ul>
-              <li>Designed Python and SQL pipelines supporting 50K+ global health records across 12 regions, improving scalability and cutting processing time by 35%</li>
-              <li>Built a global health app enabling 1,200+ rural patients to connect virtually with providers, reducing wait times by 40%</li>
-              <li>Developed an AI dashboard to track vitals for 800+ patients, improving risk detection by 22% and reducing emergency escalations by 18%</li>
+              <li>Reduced average patient wait time by 40% for 1,200+ telehealth patients with asynchronous REST endpoints, transactional scheduling that prevents double-booking, and database connection pooling</li>
+              <li>Cut processing latency by 35% on SQL and Python ETL pipelines handling 50K+ healthcare records from 12 global regions through composite indexes, query-plan tuning, and NumPy vectorization</li>
+              <li>Improved early risk detection by 22% across 800+ patients with a real-time Python telemetry pipeline that extracts sliding-window features and flags at-risk patients with multivariate anomaly detection</li>
             </ul>
           </div>
         </div>
@@ -158,9 +158,9 @@
             </div>
             <span class="timeline-role">Data Science Intern &middot; Jacksonville, FL</span>
             <ul>
-              <li>Co-built LLMs for Fortune 500 clients (Coca-Cola, J&amp;J) to reduce downtime and boost operational output across IoT pipelines</li>
-              <li>Integrated Model-Context Protocol (MCP) into AI systems for agent-based decision automation, real-time anomaly detection, and predictive maintenance</li>
-              <li>Deployed LLM agents into IoT workflows, automating data-driven insights and saving ~$2.1M annually in operational costs</li>
+              <li>Automated 15+ industrial diagnostic workflows for Coca-Cola and Johnson &amp; Johnson with LLM agents in Python and FastAPI that retrieve equipment context through vector search and act through Model Context Protocol (MCP) tools</li>
+              <li>Sustained 2,000+ sensor events per second of live MQTT telemetry with a thread-safe producer-consumer pipeline, bounded queues, and batched model inference</li>
+              <li>Cut P99 processing latency by 38% and raised inference throughput by 45% by rewriting hot paths of the Python sensor-processing code as C++ extensions through pybind11</li>
             </ul>
           </div>
         </div>
@@ -183,33 +183,25 @@
         <div class="featured-label">Featured Project</div>
         <div class="featured-inner">
           <div class="featured-text">
-            <h3>Low-Latency Trading Engine Simulator</h3>
-            <p class="featured-subtitle">C++20 &middot; Lock-Free Systems &middot; Nanosecond Benchmarking</p>
-            <p>A full-pipeline trading engine simulator modeled after real exchange infrastructure. Features lock-free SPSC ring buffers with atomic acquire-release synchronization, real-time market data ingestion and normalization, event-driven strategy execution, simulated order routing with risk checks, and comprehensive latency profiling.</p>
+            <h3>Low-Latency Data Engine</h3>
+            <p class="featured-subtitle">C++20 &middot; Lock-Free Systems &middot; 5M+ events/sec &middot; 250 ns median latency</p>
+            <p>A multithreaded C++20 trading simulator. Market events flow through a four-stage pipeline (ingestion, momentum strategy, execution, P&amp;L), with each stage on its own thread and events passed between them through lock-free SPSC ring buffers using acquire-release atomics and cache-line padding.</p>
             <div class="featured-highlights">
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Lock-free SPSC ring buffer with cache-line padding &amp; power-of-two bitmask indexing</span>
+                <span>Sustained 5M+ events per second at 250 ns median latency</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Market data feed simulator with realistic financial event models (bid/ask/trade)</span>
+                <span>Processed 10M+ simulated market events with sub-microsecond P99 latency</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Momentum/crossover strategy engine with rolling-state signal generation</span>
+                <span>Benchmarked across 32 workload configurations with P50/P95/P99 histograms</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Order management system with position limits, kill switch, and execution sim</span>
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-icon">&rarr;</span>
-                <span>Nanosecond-resolution benchmarking with P50/P95/P99/P999 latency histograms</span>
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-icon">&rarr;</span>
-                <span>Architecture comparison: lock-free vs. mutex-based queues under load</span>
+                <span>Verified in CI by a 1M-message ordering test on the ring buffer</span>
               </div>
             </div>
             <div class="featured-tags">
@@ -253,28 +245,28 @@
             <div class="featured-highlights">
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>3,500+ users, 30+ artists onboarded, 718 daily visits</span>
+                <span>Grew to 5.5K+ users and 900+ daily visits</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Proprietary AI algorithms analyze 10K+ artists across Spotify, YouTube, and social media APIs</span>
+                <span>C++20 audio-analysis service scores 50K+ artists from 1M+ data points</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>Fan-investor platform model enabling direct artist-fan investment relationships</span>
+                <span>React and TypeScript front end, FastAPI gateway with OAuth and Redis caching</span>
               </div>
               <div class="highlight-item">
                 <span class="highlight-icon">&rarr;</span>
-                <span>TAM: $100B+ global music industry &middot; SAM: $500M&ndash;$750M fan-investing opportunity</span>
+                <span>Cut data acquisition latency by 42% across 5+ music APIs with async batching, Redis caching, and exponential backoff</span>
               </div>
             </div>
             <div class="featured-tags">
-              <span class="tag">Python</span>
-              <span class="tag">Flask</span>
-              <span class="tag">Spotify API</span>
-              <span class="tag">AI/ML</span>
               <span class="tag">React</span>
               <span class="tag">TypeScript</span>
+              <span class="tag">FastAPI</span>
+              <span class="tag">C++20</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Redis</span>
             </div>
             <div class="featured-links">
               <a href="https://musistash.com/" target="_blank" rel="noopener" class="btn">Visit musistash.com &nearr;</a>
@@ -283,20 +275,20 @@
           <div class="featured-visual">
             <div class="musistash-stats">
               <div class="stat-block">
-                <span class="stat-number">3.5K+</span>
+                <span class="stat-number">5.5K+</span>
                 <span class="stat-label">Users</span>
               </div>
               <div class="stat-block">
-                <span class="stat-number">30+</span>
-                <span class="stat-label">Artists</span>
-              </div>
-              <div class="stat-block">
-                <span class="stat-number">718</span>
+                <span class="stat-number">900+</span>
                 <span class="stat-label">Daily Visits</span>
               </div>
               <div class="stat-block">
-                <span class="stat-number">10K+</span>
-                <span class="stat-label">Artists Analyzed</span>
+                <span class="stat-number">50K+</span>
+                <span class="stat-label">Artists Scored</span>
+              </div>
+              <div class="stat-block">
+                <span class="stat-number">1M+</span>
+                <span class="stat-label">Data Points</span>
               </div>
             </div>
           </div>
@@ -307,21 +299,40 @@
       <div class="project-grid">
         <div class="project-card reveal">
           <div class="project-card-top">
-            <span class="project-type">Full-Stack</span>
+            <span class="project-type">AI Agents</span>
+            <a href="https://github.com/akshathap06/RobinhoodTradingEngine" target="_blank" rel="noopener" aria-label="GitHub" class="project-link-icon">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+            </a>
+          </div>
+          <h3>Robinhood Trading Engine</h3>
+          <p class="project-subtitle">Multi-Agent AI Trading Desk</p>
+          <p>Turns tickers, headlines, and chart screenshots into entry, stop, and target calls with 5 specialist LLM agents (technical, fundamental, news, macro, sentiment) under a portfolio-manager agent, with broker access through MCP. Every order passes a deterministic risk guard covered by 14 unit tests in CI, and a LightGBM model retrained nightly selects intraday trades.</p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">FastAPI</span>
+            <span class="tag">LightGBM</span>
+            <span class="tag">LLM Agents</span>
+            <span class="tag">MCP</span>
+            <span class="tag">React</span>
+          </div>
+        </div>
+
+        <div class="project-card reveal">
+          <div class="project-card-top">
+            <span class="project-type">Mobile</span>
             <a href="https://github.com/akshathap06/Pickup" target="_blank" rel="noopener" aria-label="GitHub" class="project-link-icon">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
             </a>
           </div>
-          <h3>PICKUP</h3>
-          <p class="project-subtitle">Subscription-Based Ride Share Service</p>
-          <p>Real-time ride-sharing platform with Redis geospatial indexing for O(log n) nearest-driver matching, OSRM routing for live ETA, PostgreSQL row-level locking for concurrent-safe ride lifecycle, and WebSocket GPS streaming every 2&ndash;3 seconds.</p>
+          <h3>PickUp</h3>
+          <p class="project-subtitle">Subscription-Based Ride Share App</p>
+          <p>Guarantees exactly one driver per ride under concurrent accepts with an atomic PostgreSQL matching function, enforces a 6-state ride lifecycle with a database trigger, and pushes live updates to both apps over Supabase Realtime WebSockets. Fares are priced server-side by a Deno Edge Function on Mapbox routes, and Row Level Security gates every table.</p>
           <div class="project-tags">
-            <span class="tag">React</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">Socket.io</span>
-            <span class="tag">Redis</span>
+            <span class="tag">React Native</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Supabase</span>
             <span class="tag">PostgreSQL</span>
-            <span class="tag">Docker</span>
+            <span class="tag">WebSockets</span>
           </div>
         </div>
 
@@ -332,16 +343,15 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
             </a>
           </div>
-          <h3>Stock Trading Analyzer</h3>
-          <p class="project-subtitle">Real-Time Quantitative Analysis Platform</p>
-          <p>GPT-4-powered stock analysis platform aggregating live market data, sentiment, and technical indicators from Finnhub, SEC EDGAR, and Polygon APIs. FastAPI backend with TypeScript frontend for automated SEC scraping, dynamic charts, and sub-second backtesting.</p>
+          <h3>Stock Research Dashboard</h3>
+          <p class="project-subtitle">Spreadsheet-Style Research Tool</p>
+          <p>Type tickers into a table and get live prices, 30-day volatility, beta vs. the S&amp;P 500, Finnhub news, and LLM-written summaries.</p>
           <div class="project-tags">
             <span class="tag">Python</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">GPT-4</span>
+            <span class="tag">Streamlit</span>
+            <span class="tag">pandas</span>
+            <span class="tag">OpenAI</span>
             <span class="tag">Finnhub API</span>
-            <span class="tag">React</span>
           </div>
         </div>
       </div>
@@ -362,47 +372,56 @@
           <div class="skill-tags">
             <span class="tag">Python</span>
             <span class="tag">C / C++</span>
-            <span class="tag">JavaScript</span>
             <span class="tag">TypeScript</span>
+            <span class="tag">JavaScript</span>
             <span class="tag">SQL</span>
-            <span class="tag">HTML / CSS</span>
+            <span class="tag">Bash</span>
           </div>
         </div>
         <div class="skill-group reveal">
-          <h3>Frameworks &amp; Libraries</h3>
+          <h3>Backend &amp; Systems</h3>
           <div class="skill-tags">
-            <span class="tag">React</span>
-            <span class="tag">Node.js</span>
             <span class="tag">FastAPI</span>
-            <span class="tag">Flask</span>
-            <span class="tag">Pandas</span>
-            <span class="tag">Scikit-learn</span>
-            <span class="tag">SQLAlchemy</span>
-            <span class="tag">Matplotlib</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Infrastructure &amp; Tools</h3>
-          <div class="skill-tags">
-            <span class="tag">Git</span>
-            <span class="tag">Docker</span>
-            <span class="tag">Redis</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Spring</span>
+            <span class="tag">REST</span>
+            <span class="tag">WebSockets</span>
+            <span class="tag">Kafka</span>
+            <span class="tag">Multithreading</span>
+            <span class="tag">Lock-Free Data Structures</span>
             <span class="tag">PostgreSQL</span>
-            <span class="tag">Google Cloud</span>
-            <span class="tag">REST APIs</span>
-            <span class="tag">CMake</span>
-            <span class="tag">Linux</span>
+            <span class="tag">Redis</span>
+            <span class="tag">Supabase</span>
           </div>
         </div>
         <div class="skill-group reveal">
-          <h3>Specializations</h3>
+          <h3>Cloud &amp; DevOps</h3>
           <div class="skill-tags">
-            <span class="tag">LLMs &amp; AI Agents</span>
-            <span class="tag">Lock-Free Systems</span>
-            <span class="tag">Low-Latency Engineering</span>
-            <span class="tag">AI/ML Pipelines</span>
-            <span class="tag">Quantitative Analysis</span>
-            <span class="tag">IoT Platforms</span>
+            <span class="tag">AWS (S3, DataSync)</span>
+            <span class="tag">GCP</span>
+            <span class="tag">Docker</span>
+            <span class="tag">Kubernetes</span>
+            <span class="tag">Jenkins</span>
+            <span class="tag">GitHub Actions</span>
+            <span class="tag">Datadog</span>
+            <span class="tag">Linux</span>
+            <span class="tag">Git</span>
+            <span class="tag">CMake</span>
+          </div>
+        </div>
+        <div class="skill-group reveal">
+          <h3>AI/ML &amp; Frontend</h3>
+          <div class="skill-tags">
+            <span class="tag">LLM Agents</span>
+            <span class="tag">MCP</span>
+            <span class="tag">scikit-learn</span>
+            <span class="tag">XGBoost</span>
+            <span class="tag">LightGBM</span>
+            <span class="tag">pandas</span>
+            <span class="tag">NumPy</span>
+            <span class="tag">React</span>
+            <span class="tag">React Native (Expo)</span>
+            <span class="tag">Tailwind</span>
           </div>
         </div>
       </div>
