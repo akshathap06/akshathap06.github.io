@@ -4,457 +4,338 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Akshat Thapliyal | Software Engineer</title>
-  <meta name="description" content="Akshat Thapliyal — Software Engineer building high-performance systems in AI, finance, and low-latency engineering.">
+  <meta name="description" content="Akshat Thapliyal: software engineer building low-latency systems, AI agents and full-stack products. CS & Applied Math at FSU. Live demos of every project.">
+  <meta property="og:title" content="Akshat Thapliyal | Software Engineer">
+  <meta property="og:description" content="Low-latency C++, multi-agent AI and full-stack products, each with a live demo.">
+  <meta property="og:image" content="https://akshathap06.github.io/assets/projects/llt-poster.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#050505">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Outfit:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
+  <a class="skip" href="#work">Skip to projects</a>
 
-  <!-- Loader -->
-  <div class="loader" id="loader">
-    <div class="loader-inner">
-      <span class="loader-text">AT</span>
-      <div class="loader-bar"></div>
-    </div>
-  </div>
-
-  <!-- Navigation -->
   <nav class="nav" id="nav">
-    <a href="#hero" class="nav-logo">AT</a>
+    <a href="#top" class="nav-logo" aria-label="Back to top">AT</a>
     <div class="nav-links" id="nav-links">
-      <a href="#about">About</a>
+      <a href="#work">Work</a>
       <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
       <a href="#skills">Skills</a>
       <a href="#contact">Contact</a>
     </div>
     <div class="nav-right">
       <a href="https://github.com/akshathap06" target="_blank" rel="noopener" class="nav-social" aria-label="GitHub">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
       </a>
-      <a href="https://www.linkedin.com/in/akshat-thapliyal-64b875279" target="_blank" rel="noopener" class="nav-social" aria-label="LinkedIn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      <a href="https://www.linkedin.com/in/akshat-thapliyal-64b875279/" target="_blank" rel="noopener" class="nav-social" aria-label="LinkedIn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
       </a>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
-        <span></span>
-        <span></span>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span>
       </button>
     </div>
   </nav>
 
   <!-- Hero -->
-  <section id="hero">
-    <div class="hero-content">
-      <div class="hero-name">
-        <div class="hero-line-wrap"><div class="hero-line">AKSHAT</div></div>
-        <div class="hero-line-wrap"><div class="hero-line">THAPLIYAL</div></div>
+  <header id="top" class="hero">
+    <div class="hero-inner">
+      <p class="hero-kicker reveal">Software Engineer · New York, NY</p>
+      <h1 class="hero-name reveal">Akshat<br>Thapliyal</h1>
+      <p class="hero-tagline reveal">I build fast, reliable systems: lock-free C++ pipelines, multi-agent AI, and full-stack products people actually use. Every project below has a live demo you can run.</p>
+      <div class="hero-cta reveal">
+        <a href="#work" class="btn btn-solid">See the work</a>
+        <a href="mailto:Akshathapliyal27@gmail.com" class="btn">Email me</a>
       </div>
-      <div class="hero-meta">
-        <span>Software Engineer</span>
-        <span class="dot">&middot;</span>
-        <span>CS &amp; Applied Math</span>
-        <span class="dot">&middot;</span>
-        <span>FSU &rsquo;28</span>
-      </div>
-      <p class="hero-tagline">Building high-performance systems at the intersection of AI, finance, and low-latency engineering.</p>
+      <dl class="hero-stats reveal">
+        <div><dt>220&nbsp;ns</dt><dd>median latency at 5M events/s, C++20 engine</dd></div>
+        <div><dt>5.5K+</dt><dd>users on MusiStash, the startup I founded</dd></div>
+        <div><dt>3</dt><dd>engineering internships: ASRC (Space Force), J&amp;J, Sorba AI</dd></div>
+      </dl>
     </div>
-    <div class="scroll-indicator">
-      <span>SCROLL</span>
-      <div class="scroll-line"></div>
-    </div>
-  </section>
+  </header>
 
-  <!-- About -->
-  <section id="about">
-    <div class="section-container">
-      <div class="section-header">
-        <span class="section-num">01</span>
-        <div class="section-line"></div>
-        <h2>About</h2>
-      </div>
-      <div class="about-grid">
-        <div class="about-text reveal">
-          <p>I'm a Computer Science and Applied Mathematics student at Florida State University, focused on systems programming, quantitative finance, and AI engineering. I build software that needs to be fast, reliable, and intelligent&mdash;from lock-free ring buffers in C++20 to LLM agents running diagnostic workflows for Coca-Cola and Johnson &amp; Johnson.</p>
-          <p>Most recently I built data-migration and benchmarking tools at ASRC for U.S. Space Force SpaceX Starship mission support. Before that I built ETL and telemetry pipelines at Johnson &amp; Johnson, and LLM agents with Model Context Protocol tools at Sorba AI. I also founded MusiStash, an artist intelligence platform with 5.5K+ users.</p>
-          <p class="about-highlight">E-Board member of Code Education Club&mdash;leading LeetCode workshops on data structures and algorithms, and deploying ML models for real-world healthcare optimization.</p>
+  <main>
+    <!-- Work -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">01</span><div class="section-line"></div><h2>Selected work</h2>
         </div>
-        <div class="about-details reveal">
-          <div class="detail-card">
-            <span class="detail-label">Education</span>
-            <span class="detail-value">B.S. Computer Science<br>B.S. Applied Mathematics</span>
-          </div>
-          <div class="detail-card">
-            <span class="detail-label">Minor</span>
-            <span class="detail-value">Economics</span>
-          </div>
-          <div class="detail-card">
-            <span class="detail-label">Honors</span>
-            <span class="detail-value">Dean's List &middot; AP Scholar with Distinction &middot; Florida Academic Scholars &middot; IB Diploma &middot; Vires Scholar</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Experience -->
-  <section id="experience">
-    <div class="section-container">
-      <div class="section-header">
-        <span class="section-num">02</span>
-        <div class="section-line"></div>
-        <h2>Experience</h2>
-      </div>
-      <div class="timeline">
-
-        <div class="timeline-item reveal">
-          <div class="timeline-date">
-            <span class="timeline-year">2026</span>
-            <span class="timeline-range">Jun &ndash; Aug</span>
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-header">
-              <h3>ASRC &ndash; U.S. Space Force, SpaceX Starship Mission Support</h3>
-              <span class="timeline-badge">Internship</span>
+        <!-- Low-Latency -->
+        <article class="case reveal" id="low-latency">
+          <div class="case-media">
+            <div class="frame">
+              <div class="frame-bar"><i></i><i></i><i></i><span>akshathap06.github.io/Low-Latency-Trading-Simulator</span></div>
+              <video class="frame-video" src="assets/projects/llt-demo.mp4" poster="assets/projects/llt-poster.jpg" muted loop playsinline preload="none" aria-label="Demo: the trading engine running live in the browser, then benchmarking 10 million events"></video>
             </div>
-            <span class="timeline-role">Software Engineering Intern &middot; Cape Canaveral, FL</span>
-            <ul>
-              <li>Cut data migration time by 65% across 250+ GB of on-premises file shares with an AWS DataSync-to-S3 pipeline using incremental sync and Python integrity checks on every file before cutover</li>
-              <li>Raised file-transfer throughput by 32% with a multithreaded C++ benchmark that measured file I/O, memory use, and network latency across 24 workload configurations</li>
-              <li>Eliminated 40 hours of manual work per month and cut form processing time by 85% with Python automation that fills three standardized Air Force forms from JSON, renders them to PDF, and routes them through conditional approvals</li>
+          </div>
+          <div class="case-body">
+            <p class="case-kicker">Systems · C++20</p>
+            <h3>Low-Latency Trading Engine</h3>
+            <p class="case-lede">A four-stage market-data pipeline (ingestion, momentum strategy, execution, P&amp;L) with each stage on its own thread, handing events over through lock-free SPSC ring buffers built on acquire/release atomics and cache-line padding. The same engine compiles to 33&nbsp;KB of WebAssembly, so you can benchmark it in your browser.</p>
+            <div class="metrics">
+              <div><b>5M/s</b><span>sustained, 10M events</span></div>
+              <div><b>220&nbsp;ns</b><span>median end-to-end</span></div>
+              <div><b>32</b><span>benchmarked configs</span></div>
+            </div>
+            <ul class="case-points">
+              <li>Threaded pipeline produces bit-identical P&amp;L to a single-threaded reference run; clean under ThreadSanitizer and ASan/UBSan in CI</li>
+              <li>1M-message ordering test and a CI benchmark job on GitHub-hosted runners</li>
             </ul>
+            <div class="tags"><span>C++20</span><span>Atomics</span><span>Lock-free</span><span>WebAssembly</span><span>CMake</span><span>GitHub Actions</span></div>
+            <div class="case-links">
+              <a class="btn btn-solid" href="https://akshathap06.github.io/Low-Latency-Trading-Simulator/" target="_blank" rel="noopener">Live demo ↗</a>
+              <a class="btn" href="https://github.com/akshathap06/Low-Latency-Trading-Simulator" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
           </div>
-        </div>
+        </article>
 
-        <div class="timeline-item reveal">
-          <div class="timeline-date">
-            <span class="timeline-year">2026</span>
-            <span class="timeline-range">Jan &ndash; Apr</span>
+        <!-- Robinhood -->
+        <article class="case case-flip reveal" id="trading-desk">
+          <div class="case-media">
+            <div class="frame">
+              <div class="frame-bar"><i></i><i></i><i></i><span>akshathap06.github.io/RobinhoodTradingEngine</span></div>
+              <video class="frame-video" src="assets/projects/robinhood-demo.mp4" poster="assets/projects/robinhood-poster.jpg" muted loop playsinline preload="none" aria-label="Demo: the analyst desk rates NVDA, plots entry, stop and target, then the risk guard resizes an oversized order"></video>
+            </div>
           </div>
-          <div class="timeline-content">
-            <div class="timeline-header">
+          <div class="case-body">
+            <p class="case-kicker">AI agents · Python</p>
+            <h3>Robinhood Trading Engine</h3>
+            <p class="case-lede">A multi-agent trading desk: five specialist agents (technical, fundamental, news, macro, sentiment) report to a portfolio-manager agent that returns entry, stop and target calls from a ticker, headline or chart screenshot, with broker access through MCP.</p>
+            <div class="metrics">
+              <div><b>5 + 1</b><span>specialist agents + PM</span></div>
+              <div><b>14</b><span>risk-guard unit tests in CI</span></div>
+              <div><b>2R</b><span>minimum reward:risk per plan</span></div>
+            </div>
+            <ul class="case-points">
+              <li>Every order passes a deterministic, unit-tested risk guard (sizing caps, drawdown breaker, liquidity floor, mandatory stop) before it can reach the broker</li>
+              <li>LightGBM model retrained nightly on journaled trade outcomes selects intraday trades</li>
+            </ul>
+            <div class="tags"><span>Python</span><span>FastAPI</span><span>LightGBM</span><span>LLM agents</span><span>MCP</span><span>React</span></div>
+            <div class="case-links">
+              <a class="btn btn-solid" href="https://akshathap06.github.io/RobinhoodTradingEngine/" target="_blank" rel="noopener">Live demo ↗</a>
+              <a class="btn" href="https://github.com/akshathap06/RobinhoodTradingEngine" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+            <p class="case-note">Demo runs on recorded backend output with simulated prices; no broker connected.</p>
+          </div>
+        </article>
+
+        <!-- MusiStash -->
+        <article class="case reveal" id="musistash">
+          <div class="case-media">
+            <div class="frame">
+              <div class="frame-bar"><i></i><i></i><i></i><span>musistash.com</span></div>
+              <div class="frame-swap">
+                <img src="assets/projects/musistash-hero.webp" alt="MusiStash landing page: find the right promoter, find the fans who invest in your dreams" width="1200" height="750" loading="lazy">
+                <img src="assets/projects/musistash-features.webp" alt="MusiStash features: AI artist analysis, audio DNA analysis, venue recommendations" width="1200" height="750" loading="lazy">
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <p class="case-kicker">Startup · Founder</p>
+            <h3>MusiStash</h3>
+            <p class="case-lede">An artist-intelligence platform that analyzes an artist's sound and market, then connects them with the promoters, venues and fans who fit. React and TypeScript front end, a FastAPI gateway with OAuth and Redis caching, and a C++20 audio-analysis service.</p>
+            <div class="metrics">
+              <div><b>5.5K+</b><span>users</span></div>
+              <div><b>900+</b><span>daily visits</span></div>
+              <div><b>50K+</b><span>artists scored</span></div>
+            </div>
+            <ul class="case-points">
+              <li>Cut data-acquisition latency 42% across 5+ music APIs with concurrent async batches, Redis caching and exponential backoff</li>
+              <li>C++20 service scores artists from 1M+ data points</li>
+            </ul>
+            <div class="tags"><span>React</span><span>TypeScript</span><span>FastAPI</span><span>C++20</span><span>PostgreSQL</span><span>Redis</span></div>
+            <div class="case-links">
+              <a class="btn btn-solid" href="https://musistash.com/" target="_blank" rel="noopener">Visit musistash.com ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PickUp -->
+        <article class="case case-flip reveal" id="pickup">
+          <div class="case-media">
+            <div class="frame frame-term" id="pg-demo">
+              <div class="frame-bar"><i></i><i></i><i></i><span>Postgres · running in your browser</span></div>
+              <div class="pg">
+                <ol class="pg-states" aria-label="Ride lifecycle">
+                  <li data-s="requested">requested</li>
+                  <li data-s="accepted">accepted</li>
+                  <li data-s="en_route">en_route</li>
+                  <li data-s="arrived">arrived</li>
+                  <li data-s="in_progress">in_progress</li>
+                  <li data-s="completed">completed</li>
+                  <li data-s="canceled" class="pg-cancel">canceled</li>
+                </ol>
+                <div class="pg-actions" aria-label="Actions">
+                  <button class="pg-boot btn btn-solid" data-act="boot">Boot Postgres &amp; load PickUp's schema</button>
+                  <button data-act="request" disabled>Rider requests ride</button>
+                  <button data-act="race" disabled>Two drivers accept</button>
+                  <button data-act="advance" disabled>Advance status</button>
+                  <button data-act="skip" disabled>Skip to completed</button>
+                  <button data-act="cancel" disabled>Cancel ride</button>
+                  <button data-act="expire" disabled>Expire Sam's subscription</button>
+                </div>
+                <pre class="pg-log" aria-live="polite"><span class="dim">-- Click "Boot Postgres" to run the repo's schema.sql and
+-- 001_ride_lifecycle.sql, unmodified, in PGlite (Postgres
+-- compiled to WebAssembly). Then try to break the rules.</span></pre>
+              </div>
+            </div>
+          </div>
+          <div class="case-body">
+            <p class="case-kicker">Mobile · Postgres</p>
+            <h3>PickUp</h3>
+            <p class="case-lede">A subscription-based ride-share app in React Native. The hard rules live in the database, so they hold no matter which client calls the API. The live panel runs that SQL for real, right in your browser.</p>
+            <div class="metrics">
+              <div><b>1</b><span>driver per ride, guaranteed</span></div>
+              <div><b>6</b><span>ride states enforced by trigger</span></div>
+              <div><b>RLS</b><span>on every table</span></div>
+            </div>
+            <ul class="case-points">
+              <li>Matching is an atomic PostgreSQL function: a conditional UPDATE lets exactly one driver win a ride</li>
+              <li>A trigger rejects any status change that skips or reverses a step; Supabase Realtime pushes live updates to both apps</li>
+              <li>Fares priced server-side by a Deno Edge Function on Mapbox routes; drivers gated by subscription with Row Level Security</li>
+            </ul>
+            <div class="tags"><span>React Native</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>WebSockets</span></div>
+            <div class="case-links">
+              <a class="btn" href="https://github.com/akshathap06/Pickup" target="_blank" rel="noopener">GitHub ↗</a>
+              <a class="btn" href="https://github.com/akshathap06/Pickup/blob/main/server/migrations/001_ride_lifecycle.sql" target="_blank" rel="noopener">Read the SQL ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Smaller project -->
+        <div class="mini-grid">
+          <article class="mini reveal">
+            <p class="case-kicker">Quant · Python</p>
+            <h3>Stock Research Dashboard</h3>
+            <p>Type tickers into a spreadsheet-style table and get live prices, 30-day volatility, beta vs. the S&amp;P 500, Finnhub news and LLM-written summaries.</p>
+            <div class="tags"><span>Python</span><span>Streamlit</span><span>pandas</span><span>OpenAI</span></div>
+            <a class="mini-link" href="https://github.com/akshathap06/Stock_Research" target="_blank" rel="noopener">GitHub ↗</a>
+          </article>
+          <article class="mini reveal">
+            <p class="case-kicker">More</p>
+            <h3>Everything else</h3>
+            <p>Coursework systems projects, experiments, and earlier versions of the work above.</p>
+            <a class="mini-link" href="https://github.com/akshathap06?tab=repositories" target="_blank" rel="noopener">All repositories ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">02</span><div class="section-line"></div><h2>Experience</h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <div class="timeline-date"><span class="timeline-year">2026</span><span class="timeline-range">Jun – Aug</span></div>
+            <div class="timeline-content">
+              <h3>ASRC · U.S. Space Force, SpaceX Starship Mission Support</h3>
+              <span class="timeline-role">Software Engineering Intern · Cape Canaveral, FL</span>
+              <ul>
+                <li>Cut data migration time by 65% across 250+ GB of on-premises file shares with an AWS DataSync-to-S3 pipeline using incremental sync and Python integrity checks on every file before cutover</li>
+                <li>Raised file-transfer throughput by 32% with a multithreaded C++ benchmark that measured file I/O, memory use, and network latency across 24 workload configurations</li>
+                <li>Eliminated 40 hours of manual work per month and cut form processing time by 85% with Python automation that fills three standardized Air Force forms from JSON, renders them to PDF, and routes them through conditional approvals</li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-date"><span class="timeline-year">2026</span><span class="timeline-range">Jan – Apr</span></div>
+            <div class="timeline-content">
               <h3>Johnson &amp; Johnson</h3>
-              <span class="timeline-badge">Internship</span>
+              <span class="timeline-role">Data Science Intern · Philadelphia, PA</span>
+              <ul>
+                <li>Reduced average patient wait time by 40% for 1,200+ telehealth patients with asynchronous REST endpoints, transactional scheduling that prevents double-booking, and database connection pooling</li>
+                <li>Cut processing latency by 35% on SQL and Python ETL pipelines handling 50K+ healthcare records from 12 global regions through composite indexes, query-plan tuning, and NumPy vectorization</li>
+                <li>Improved early risk detection by 22% across 800+ patients with a real-time Python telemetry pipeline that extracts sliding-window features and flags at-risk patients with multivariate anomaly detection</li>
+              </ul>
             </div>
-            <span class="timeline-role">Data Science Intern &middot; Philadelphia, PA</span>
-            <ul>
-              <li>Reduced average patient wait time by 40% for 1,200+ telehealth patients with asynchronous REST endpoints, transactional scheduling that prevents double-booking, and database connection pooling</li>
-              <li>Cut processing latency by 35% on SQL and Python ETL pipelines handling 50K+ healthcare records from 12 global regions through composite indexes, query-plan tuning, and NumPy vectorization</li>
-              <li>Improved early risk detection by 22% across 800+ patients with a real-time Python telemetry pipeline that extracts sliding-window features and flags at-risk patients with multivariate anomaly detection</li>
-            </ul>
           </div>
-        </div>
-
-        <div class="timeline-item reveal">
-          <div class="timeline-date">
-            <span class="timeline-year">2025</span>
-            <span class="timeline-range">May &ndash; Aug</span>
-          </div>
-          <div class="timeline-content">
-            <div class="timeline-header">
+          <div class="timeline-item reveal">
+            <div class="timeline-date"><span class="timeline-year">2025</span><span class="timeline-range">May – Aug</span></div>
+            <div class="timeline-content">
               <h3>Sorba AI</h3>
-              <span class="timeline-badge">Internship</span>
-            </div>
-            <span class="timeline-role">Data Science Intern &middot; Jacksonville, FL</span>
-            <ul>
-              <li>Automated 15+ industrial diagnostic workflows for Coca-Cola and Johnson &amp; Johnson with LLM agents in Python and FastAPI that retrieve equipment context through vector search and act through Model Context Protocol (MCP) tools</li>
-              <li>Sustained 2,000+ sensor events per second of live MQTT telemetry with a thread-safe producer-consumer pipeline, bounded queues, and batched model inference</li>
-              <li>Cut P99 processing latency by 38% and raised inference throughput by 45% by rewriting hot paths of the Python sensor-processing code as C++ extensions through pybind11</li>
-            </ul>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- Projects -->
-  <section id="projects">
-    <div class="section-container">
-      <div class="section-header">
-        <span class="section-num">03</span>
-        <div class="section-line"></div>
-        <h2>Projects</h2>
-      </div>
-
-      <!-- Featured Project -->
-      <div class="featured-project reveal">
-        <div class="featured-label">Featured Project</div>
-        <div class="featured-inner">
-          <div class="featured-text">
-            <h3>Low-Latency Data Engine</h3>
-            <p class="featured-subtitle">C++20 &middot; Lock-Free Systems &middot; 5M+ events/sec &middot; 250 ns median latency</p>
-            <p>A multithreaded C++20 trading simulator. Market events flow through a four-stage pipeline (ingestion, momentum strategy, execution, P&amp;L), with each stage on its own thread and events passed between them through lock-free SPSC ring buffers using acquire-release atomics and cache-line padding.</p>
-            <div class="featured-highlights">
-              <div class="highlight-item">
-                <span class="highlight-icon">&rarr;</span>
-                <span>Sustained 5M+ events per second at 250 ns median latency</span>
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-icon">&rarr;</span>
-                <span>Processed 10M+ simulated market events with sub-microsecond P99 latency</span>
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-icon">&rarr;</span>
-                <span>Benchmarked across 32 workload configurations with P50/P95/P99 histograms</span>
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-icon">&rarr;</span>
-                <span>Verified in CI by a 1M-message ordering test on the ring buffer</span>
-              </div>
-            </div>
-            <div class="featured-tags">
-              <span class="tag">C++20</span>
-              <span class="tag">Atomics</span>
-              <span class="tag">Lock-Free Queues</span>
-              <span class="tag">CMake</span>
-              <span class="tag">Memory Ordering</span>
-              <span class="tag">Cache-Line Optimization</span>
-            </div>
-            <div class="featured-links">
-              <a href="https://github.com/akshathap06/Low-Latency-Trading-Simulator" target="_blank" rel="noopener" class="btn">View on GitHub &nearr;</a>
-            </div>
-          </div>
-          <div class="featured-visual">
-            <div class="arch-diagram">
-              <div class="arch-node" data-label="Market Data Feed">MDF</div>
-              <div class="arch-arrow">&darr;</div>
-              <div class="arch-node" data-label="SPSC Ring Buffer">RB</div>
-              <div class="arch-arrow">&darr;</div>
-              <div class="arch-node" data-label="Strategy Engine">SE</div>
-              <div class="arch-arrow">&darr;</div>
-              <div class="arch-node" data-label="Order Router">OR</div>
-              <div class="arch-arrow">&darr;</div>
-              <div class="arch-node" data-label="Exchange Simulator">EX</div>
-              <div class="arch-arrow">&darr;</div>
-              <div class="arch-node" data-label="Metrics Engine">ME</div>
+              <span class="timeline-role">Data Science Intern · Jacksonville, FL</span>
+              <ul>
+                <li>Automated 15+ industrial diagnostic workflows for Coca-Cola and Johnson &amp; Johnson with LLM agents in Python and FastAPI that retrieve equipment context through vector search and act through Model Context Protocol (MCP) tools</li>
+                <li>Sustained 2,000+ sensor events per second of live MQTT telemetry with a thread-safe producer-consumer pipeline, bounded queues, and batched model inference</li>
+                <li>Cut P99 processing latency by 38% and raised inference throughput by 45% by rewriting hot paths of the Python sensor-processing code as C++ extensions through pybind11</li>
+              </ul>
             </div>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Featured Startup: MusiStash -->
-      <div class="featured-project reveal">
-        <div class="featured-label accent">Startup &middot; Founder</div>
-        <div class="featured-inner">
-          <div class="featured-text">
-            <h3>MusiStash AI</h3>
-            <p class="featured-subtitle">The Financial Infrastructure for the Next Generation of Artists</p>
-            <p>Founded and built the operating system for music investment. MusiStash enables independent artists to raise capital directly from fans through transparent, equity-style project packages while retaining ownership and creative control. Our AI-powered platform analyzes audio signals, market momentum, and genre benchmarks to generate predictive insights, transforming music funding into a data-informed asset class.</p>
-            <div class="featured-highlights">
-              <div class="highlight-item">
-                <span class="highlight-icon">&rarr;</span>
-                <span>Grew to 5.5K+ users and 900+ daily visits</span>
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-icon">&rarr;</span>
-                <span>C++20 audio-analysis service scores 50K+ artists from 1M+ data points</span>
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-icon">&rarr;</span>
-                <span>React and TypeScript front end, FastAPI gateway with OAuth and Redis caching</span>
-              </div>
-              <div class="highlight-item">
-                <span class="highlight-icon">&rarr;</span>
-                <span>Cut data acquisition latency by 42% across 5+ music APIs with async batching, Redis caching, and exponential backoff</span>
-              </div>
-            </div>
-            <div class="featured-tags">
-              <span class="tag">React</span>
-              <span class="tag">TypeScript</span>
-              <span class="tag">FastAPI</span>
-              <span class="tag">C++20</span>
-              <span class="tag">PostgreSQL</span>
-              <span class="tag">Redis</span>
-            </div>
-            <div class="featured-links">
-              <a href="https://musistash.com/" target="_blank" rel="noopener" class="btn">Visit musistash.com &nearr;</a>
-            </div>
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">03</span><div class="section-line"></div><h2>About</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <img class="about-photo" src="assets/akshat.jpg" alt="Akshat Thapliyal" width="160" height="160" loading="lazy">
+            <p>I'm a Computer Science and Applied Mathematics student at Florida State University. I like problems where speed and correctness both matter, from lock-free ring buffers in C++20 to LLM agents running diagnostic workflows for Coca-Cola and Johnson &amp; Johnson.</p>
+            <p>Most recently I built data-migration and benchmarking tools at ASRC for U.S. Space Force SpaceX Starship mission support. Before that I built ETL and telemetry pipelines at Johnson &amp; Johnson and LLM agents with MCP tools at Sorba AI. I also founded MusiStash, an artist-intelligence platform with 5.5K+ users.</p>
+            <p class="about-highlight">E-Board member of Code Education Club, leading LeetCode workshops on data structures and algorithms.</p>
           </div>
-          <div class="featured-visual">
-            <div class="musistash-stats">
-              <div class="stat-block">
-                <span class="stat-number">5.5K+</span>
-                <span class="stat-label">Users</span>
-              </div>
-              <div class="stat-block">
-                <span class="stat-number">900+</span>
-                <span class="stat-label">Daily Visits</span>
-              </div>
-              <div class="stat-block">
-                <span class="stat-number">50K+</span>
-                <span class="stat-label">Artists Scored</span>
-              </div>
-              <div class="stat-block">
-                <span class="stat-number">1M+</span>
-                <span class="stat-label">Data Points</span>
-              </div>
-            </div>
+          <div class="about-details reveal">
+            <div class="detail-card"><span class="detail-label">Education</span><span class="detail-value">Florida State University · Expected 2028<br>B.S. Computer Science · B.S. Applied Mathematics<br>GPA 3.8</span></div>
+            <div class="detail-card"><span class="detail-label">Coursework</span><span class="detail-value">Data Structures &amp; Algorithms · Operating Systems · Software Engineering · Parallel Secure Programming · Linear Algebra · Discrete Math</span></div>
+            <div class="detail-card"><span class="detail-label">Honors</span><span class="detail-value">Dean's List · AP Scholar with Distinction · Florida Academic Scholars · IB Diploma · Vires Scholar</span></div>
           </div>
         </div>
       </div>
+    </section>
 
-      <!-- Project Grid -->
-      <div class="project-grid">
-        <div class="project-card reveal">
-          <div class="project-card-top">
-            <span class="project-type">AI Agents</span>
-            <a href="https://github.com/akshathap06/RobinhoodTradingEngine" target="_blank" rel="noopener" aria-label="GitHub" class="project-link-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-            </a>
-          </div>
-          <h3>Robinhood Trading Engine</h3>
-          <p class="project-subtitle">Multi-Agent AI Trading Desk</p>
-          <p>Turns tickers, headlines, and chart screenshots into entry, stop, and target calls with 5 specialist LLM agents (technical, fundamental, news, macro, sentiment) under a portfolio-manager agent, with broker access through MCP. Every order passes a deterministic risk guard covered by 14 unit tests in CI, and a LightGBM model retrained nightly selects intraday trades.</p>
-          <div class="project-tags">
-            <span class="tag">Python</span>
-            <span class="tag">FastAPI</span>
-            <span class="tag">LightGBM</span>
-            <span class="tag">LLM Agents</span>
-            <span class="tag">MCP</span>
-            <span class="tag">React</span>
-          </div>
+    <!-- Skills -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">04</span><div class="section-line"></div><h2>Skills</h2>
         </div>
-
-        <div class="project-card reveal">
-          <div class="project-card-top">
-            <span class="project-type">Mobile</span>
-            <a href="https://github.com/akshathap06/Pickup" target="_blank" rel="noopener" aria-label="GitHub" class="project-link-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-            </a>
-          </div>
-          <h3>PickUp</h3>
-          <p class="project-subtitle">Subscription-Based Ride Share App</p>
-          <p>Guarantees exactly one driver per ride under concurrent accepts with an atomic PostgreSQL matching function, enforces a 6-state ride lifecycle with a database trigger, and pushes live updates to both apps over Supabase Realtime WebSockets. Fares are priced server-side by a Deno Edge Function on Mapbox routes, and Row Level Security gates every table.</p>
-          <div class="project-tags">
-            <span class="tag">React Native</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">Supabase</span>
-            <span class="tag">PostgreSQL</span>
-            <span class="tag">WebSockets</span>
-          </div>
+        <div class="skills-grid">
+          <div class="skill-group reveal"><h3>Languages</h3><div class="tags"><span>Python</span><span>C / C++</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span><span>Bash</span></div></div>
+          <div class="skill-group reveal"><h3>Backend &amp; Systems</h3><div class="tags"><span>FastAPI</span><span>Node.js</span><span>Spring</span><span>REST</span><span>WebSockets</span><span>Kafka</span><span>Multithreading</span><span>Lock-free data structures</span><span>PostgreSQL</span><span>Redis</span><span>Supabase</span></div></div>
+          <div class="skill-group reveal"><h3>Cloud &amp; DevOps</h3><div class="tags"><span>AWS (S3, DataSync)</span><span>GCP</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>GitHub Actions</span><span>Datadog</span><span>Linux</span><span>Git</span><span>CMake</span></div></div>
+          <div class="skill-group reveal"><h3>AI/ML &amp; Frontend</h3><div class="tags"><span>LLM agents</span><span>MCP</span><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>pandas</span><span>NumPy</span><span>React</span><span>React Native (Expo)</span><span>Tailwind</span></div></div>
         </div>
+      </div>
+    </section>
 
-        <div class="project-card reveal">
-          <div class="project-card-top">
-            <span class="project-type">Quantitative</span>
-            <a href="https://github.com/akshathap06/Stock_Research" target="_blank" rel="noopener" aria-label="GitHub" class="project-link-icon">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-            </a>
-          </div>
-          <h3>Stock Research Dashboard</h3>
-          <p class="project-subtitle">Spreadsheet-Style Research Tool</p>
-          <p>Type tickers into a table and get live prices, 30-day volatility, beta vs. the S&amp;P 500, Finnhub news, and LLM-written summaries.</p>
-          <div class="project-tags">
-            <span class="tag">Python</span>
-            <span class="tag">Streamlit</span>
-            <span class="tag">pandas</span>
-            <span class="tag">OpenAI</span>
-            <span class="tag">Finnhub API</span>
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-num">05</span><div class="section-line"></div><h2>Contact</h2>
+        </div>
+        <div class="contact-content reveal">
+          <p class="contact-lead">Hiring for software engineering, quant or AI roles? I'd love to talk.</p>
+          <a href="mailto:Akshathapliyal27@gmail.com" class="contact-email">Akshathapliyal27@gmail.com</a>
+          <div class="contact-links">
+            <a href="https://github.com/akshathap06" target="_blank" rel="noopener" class="contact-link">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/akshat-thapliyal-64b875279/" target="_blank" rel="noopener" class="contact-link">LinkedIn ↗</a>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- Skills -->
-  <section id="skills">
-    <div class="section-container">
-      <div class="section-header">
-        <span class="section-num">04</span>
-        <div class="section-line"></div>
-        <h2>Skills</h2>
-      </div>
-      <div class="skills-grid">
-        <div class="skill-group reveal">
-          <h3>Languages</h3>
-          <div class="skill-tags">
-            <span class="tag">Python</span>
-            <span class="tag">C / C++</span>
-            <span class="tag">TypeScript</span>
-            <span class="tag">JavaScript</span>
-            <span class="tag">SQL</span>
-            <span class="tag">Bash</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Backend &amp; Systems</h3>
-          <div class="skill-tags">
-            <span class="tag">FastAPI</span>
-            <span class="tag">Node.js</span>
-            <span class="tag">Spring</span>
-            <span class="tag">REST</span>
-            <span class="tag">WebSockets</span>
-            <span class="tag">Kafka</span>
-            <span class="tag">Multithreading</span>
-            <span class="tag">Lock-Free Data Structures</span>
-            <span class="tag">PostgreSQL</span>
-            <span class="tag">Redis</span>
-            <span class="tag">Supabase</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3>Cloud &amp; DevOps</h3>
-          <div class="skill-tags">
-            <span class="tag">AWS (S3, DataSync)</span>
-            <span class="tag">GCP</span>
-            <span class="tag">Docker</span>
-            <span class="tag">Kubernetes</span>
-            <span class="tag">Jenkins</span>
-            <span class="tag">GitHub Actions</span>
-            <span class="tag">Datadog</span>
-            <span class="tag">Linux</span>
-            <span class="tag">Git</span>
-            <span class="tag">CMake</span>
-          </div>
-        </div>
-        <div class="skill-group reveal">
-          <h3>AI/ML &amp; Frontend</h3>
-          <div class="skill-tags">
-            <span class="tag">LLM Agents</span>
-            <span class="tag">MCP</span>
-            <span class="tag">scikit-learn</span>
-            <span class="tag">XGBoost</span>
-            <span class="tag">LightGBM</span>
-            <span class="tag">pandas</span>
-            <span class="tag">NumPy</span>
-            <span class="tag">React</span>
-            <span class="tag">React Native (Expo)</span>
-            <span class="tag">Tailwind</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Contact -->
-  <section id="contact">
-    <div class="section-container">
-      <div class="section-header">
-        <span class="section-num">05</span>
-        <div class="section-line"></div>
-        <h2>Contact</h2>
-      </div>
-      <div class="contact-content reveal">
-        <p class="contact-lead">Interested in working together? I'm always open to discussing new opportunities in software engineering, quantitative systems, and AI.</p>
-        <a href="mailto:Akshathapliyal27@gmail.com" class="contact-email">Akshathapliyal27@gmail.com</a>
-        <div class="contact-links">
-          <a href="https://github.com/akshathap06" target="_blank" rel="noopener" class="contact-link">GitHub &nearr;</a>
-          <a href="https://www.linkedin.com/in/akshat-thapliyal-64b875279" target="_blank" rel="noopener" class="contact-link">LinkedIn &nearr;</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
   <footer class="footer">
-    <span>Akshat Thapliyal &copy; 2026</span>
-    <span>Built with purpose.</span>
+    <span>Akshat Thapliyal © 2026</span>
+    <span>U.S. Citizen · New York, NY</span>
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
-  <script src="script.js"></script>
+  <script src="script.js" type="module"></script>
 </body>
 </html>
