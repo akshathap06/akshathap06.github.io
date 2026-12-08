@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Akshat Thapliyal | Software Engineer</title>
-  <meta name="description" content="Akshat Thapliyal: software engineer building low-latency systems, AI agents and full-stack products. CS & Applied Math at FSU. Live demos of every project.">
+  <meta name="description" content="Akshat Thapliyal: software engineer building low-latency systems, distributed payment systems and full-stack products. CS & Applied Math at FSU. Live demos of every project.">
   <meta property="og:title" content="Akshat Thapliyal | Software Engineer">
-  <meta property="og:description" content="Low-latency C++, multi-agent AI and full-stack products, each with a live demo.">
+  <meta property="og:description" content="Low-latency C++, crash-safe distributed systems in Java and full-stack products, each with a live demo.">
   <meta property="og:image" content="https://akshathap06.github.io/assets/projects/llt-poster.jpg">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#050505">
@@ -47,7 +47,7 @@
     <div class="hero-inner">
       <p class="hero-kicker reveal">Software Engineer · New York, NY</p>
       <h1 class="hero-name reveal">Akshat<br>Thapliyal</h1>
-      <p class="hero-tagline reveal">I build fast, reliable systems: lock-free C++ pipelines, multi-agent AI, and full-stack products people actually use. Every project below has a live demo you can run.</p>
+      <p class="hero-tagline reveal">I build fast, reliable systems: lock-free C++ pipelines, payment systems that stay correct when things crash, and full-stack products people actually use. Every project below has a live demo you can run.</p>
       <div class="hero-cta reveal">
         <a href="#work" class="btn btn-solid">See the work</a>
         <a href="mailto:Akshathapliyal27@gmail.com" class="btn">Email me</a>
@@ -97,33 +97,34 @@
           </div>
         </article>
 
-        <!-- Robinhood -->
-        <article class="case case-flip reveal" id="trading-desk">
+        <!-- Ledgerline -->
+        <article class="case case-flip reveal" id="ledgerline">
           <div class="case-media">
             <div class="frame">
-              <div class="frame-bar"><i></i><i></i><i></i><span>akshathap06.github.io/RobinhoodTradingEngine</span></div>
-              <video class="frame-video" src="assets/projects/robinhood-demo.mp4" poster="assets/projects/robinhood-poster.jpg" muted loop playsinline preload="none" aria-label="Demo: the analyst desk rates NVDA, plots entry, stop and target, then the risk guard resizes an oversized order"></video>
+              <div class="frame-bar"><i></i><i></i><i></i><span>akshathap06.github.io/ledgerline</span></div>
+              <video class="frame-video" src="assets/projects/ledgerline-demo.mp4" poster="assets/projects/ledgerline-poster.jpg" muted loop playsinline preload="none" aria-label="Demo: payments keep balancing through lost network replies, a worker crash and an FX outage; when idempotency keys are broken, money moves twice and the invariants turn red"></video>
             </div>
           </div>
           <div class="case-body">
-            <p class="case-kicker">AI agents · Python</p>
-            <h3>Robinhood Trading Engine</h3>
-            <p class="case-lede">A multi-agent trading desk: five specialist agents (technical, fundamental, news, macro, sentiment) report to a portfolio-manager agent that returns entry, stop and target calls from a ticker, headline or chart screenshot, with broker access through MCP.</p>
+            <p class="case-kicker">Distributed systems · Java</p>
+            <h3>Ledgerline</h3>
+            <p class="case-lede">A double-entry payments ledger that moves money exactly once, even when replies are lost, processes crash mid-payment and services restart under load. Four Spring Boot services: a Postgres ledger, FX quotes over gRPC, a payments saga with compensation, and a Kafka Streams reconciler that rebuilds the books from a Debezium change stream.</p>
             <div class="metrics">
-              <div><b>5 + 1</b><span>specialist agents + PM</span></div>
-              <div><b>14</b><span>risk-guard unit tests in CI</span></div>
-              <div><b>2R</b><span>minimum reward:risk per plan</span></div>
+              <div><b>0&cent;</b><span>lost or doubled across 952 payments under chaos</span></div>
+              <div><b>23</b><span>containers &amp; pods killed mid-flight in CI</span></div>
+              <div><b>419/s</b><span>ledger transfers, p99 244&nbsp;ms</span></div>
             </div>
             <ul class="case-points">
-              <li>Every order passes a deterministic, unit-tested risk guard (sizing caps, drawdown breaker, liquidity floor, mandatory stop) before it can reach the broker</li>
-              <li>LightGBM model retrained nightly on journaled trade outcomes selects intraday trades</li>
+              <li>Every saga step writes to the ledger with an idempotency key built from payment id + step, so a step re-run after a crash replays the original result instead of charging twice</li>
+              <li>Postgres enforces double-entry on its own (deferred constraint trigger, append-only journal), and ordered row locks keep concurrent transfers deadlock-free with no overdrafts</li>
+              <li>CI boots the full stack in Docker Compose and on Kubernetes (Helm, k3d), kills services while payments flow, then checks every wallet to the cent</li>
             </ul>
-            <div class="tags"><span>Python</span><span>FastAPI</span><span>LightGBM</span><span>LLM agents</span><span>MCP</span><span>React</span></div>
+            <div class="tags"><span>Java 21</span><span>Spring Boot 4</span><span>PostgreSQL</span><span>Kafka Streams</span><span>Debezium</span><span>gRPC</span><span>Kubernetes</span><span>Terraform</span></div>
             <div class="case-links">
-              <a class="btn btn-solid" href="https://akshathap06.github.io/RobinhoodTradingEngine/" target="_blank" rel="noopener">Live demo ↗</a>
-              <a class="btn" href="https://github.com/akshathap06/RobinhoodTradingEngine" target="_blank" rel="noopener">GitHub ↗</a>
+              <a class="btn btn-solid" href="https://akshathap06.github.io/ledgerline/" target="_blank" rel="noopener">Chaos lab ↗</a>
+              <a class="btn" href="https://github.com/akshathap06/ledgerline" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
-            <p class="case-note">Demo runs on recorded backend output with simulated prices; no broker connected.</p>
+            <p class="case-note">The chaos lab runs a JavaScript port of the saga's rules; the Java services are verified in CI against real Postgres, Kafka and Debezium.</p>
           </div>
         </article>
 
@@ -305,9 +306,9 @@
           <span class="section-num">04</span><div class="section-line"></div><h2>Skills</h2>
         </div>
         <div class="skills-grid">
-          <div class="skill-group reveal"><h3>Languages</h3><div class="tags"><span>Python</span><span>C / C++</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span><span>Bash</span></div></div>
-          <div class="skill-group reveal"><h3>Backend &amp; Systems</h3><div class="tags"><span>FastAPI</span><span>Node.js</span><span>Spring</span><span>REST</span><span>WebSockets</span><span>Kafka</span><span>Multithreading</span><span>Lock-free data structures</span><span>PostgreSQL</span><span>Redis</span><span>Supabase</span></div></div>
-          <div class="skill-group reveal"><h3>Cloud &amp; DevOps</h3><div class="tags"><span>AWS (S3, DataSync)</span><span>GCP</span><span>Docker</span><span>Kubernetes</span><span>Jenkins</span><span>GitHub Actions</span><span>Datadog</span><span>Linux</span><span>Git</span><span>CMake</span></div></div>
+          <div class="skill-group reveal"><h3>Languages</h3><div class="tags"><span>Java</span><span>Python</span><span>C / C++</span><span>TypeScript</span><span>JavaScript</span><span>SQL</span><span>Bash</span></div></div>
+          <div class="skill-group reveal"><h3>Backend &amp; Systems</h3><div class="tags"><span>Spring Boot</span><span>gRPC</span><span>Kafka Streams</span><span>Debezium (CDC)</span><span>FastAPI</span><span>Node.js</span><span>REST</span><span>WebSockets</span><span>Kafka</span><span>Multithreading</span><span>Lock-free data structures</span><span>PostgreSQL</span><span>Redis</span><span>Supabase</span></div></div>
+          <div class="skill-group reveal"><h3>Cloud &amp; DevOps</h3><div class="tags"><span>AWS (S3, DataSync)</span><span>GCP</span><span>Docker</span><span>Kubernetes</span><span>Helm</span><span>Terraform</span><span>Prometheus / Grafana</span><span>Jenkins</span><span>GitHub Actions</span><span>Datadog</span><span>Linux</span><span>Git</span><span>CMake</span></div></div>
           <div class="skill-group reveal"><h3>AI/ML &amp; Frontend</h3><div class="tags"><span>LLM agents</span><span>MCP</span><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>pandas</span><span>NumPy</span><span>React</span><span>React Native (Expo)</span><span>Tailwind</span></div></div>
         </div>
       </div>
