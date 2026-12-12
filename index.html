@@ -58,7 +58,7 @@
         <img src="assets/akshat.jpg" alt="Akshat Thapliyal" width="96" height="96">
         <dl>
           <div><dt>Education</dt><dd>B.S. Computer Science &amp; B.S. Applied Mathematics, Florida State University · Dec 2027</dd></div>
-          <div><dt>Major GPA</dt><dd>3.7</dd></div>
+          <div><dt>GPA</dt><dd>3.6 (Major 3.7)</dd></div>
           <div><dt>Internships</dt><dd>ASRC (U.S. Space Force) · Johnson &amp; Johnson · Sorba AI</dd></div>
           <div><dt>Work authorization</dt><dd>U.S. Citizen · DoD security clearance</dd></div>
         </dl>
@@ -69,7 +69,7 @@
         <div><dt>5M/s</dt><dd>events at 220&nbsp;ns p50 through a C++20 pipeline</dd></div>
         <div><dt>0&cent;</dt><dd>lost across 952 payments with services killed mid-flight</dd></div>
         <div><dt>50K+</dt><dd>healthcare records in ETL pipelines, 35% faster</dd></div>
-        <div><dt>15+</dt><dd>diagnostic workflows automated with LLM agents</dd></div>
+        <div><dt>5.5K+</dt><dd>users on MusiStash, the artist-analytics platform I run</dd></div>
       </dl>
     </div>
   </header>
@@ -97,8 +97,8 @@
             <p>Python and SQL pipelines that turn messy, high-volume data into something a team can act on.</p>
             <ul>
               <li>ETL over 50K+ records from 12 regions, 35% lower latency</li>
-              <li>Real-time telemetry and anomaly detection, 22% better early risk detection</li>
-              <li>pandas, NumPy, scikit-learn and XGBoost models in production code</li>
+              <li>Prototyped real-time anomaly detection on streaming patient vitals</li>
+              <li>pandas and NumPy vectorization for reporting pipelines</li>
             </ul>
           </article>
           <article class="focus reveal">
@@ -131,10 +131,10 @@
               <span class="job-date">Jun – Aug 2026</span>
             </div>
             <ul>
-              <li>Cut data migration time 65% across 250+ GB of on-premises file shares with an AWS DataSync-to-S3 pipeline using incremental sync and Python integrity checks on every file before cutover.</li>
-              <li>Raised file-transfer throughput 32% with a multithreaded C++ benchmark that measured file I/O, memory use and network latency across 24 workload configurations.</li>
-              <li>Eliminated 40 hours of manual work per month and cut form processing time 85% with Python automation that fills three standardized Air Force forms from JSON, renders them to PDF and routes them through conditional approvals.</li>
-              <li>Centralized assignment tracking for 500+ devices and 150+ personnel with a relational data model, OData-filtered queries and state-based check-out and return workflows.</li>
+              <li>Moved 250+ GB of on-premises file shares into AWS S3 with a DataSync pipeline using incremental sync, plus a Python script that compared every file’s checksum before cutover.</li>
+              <li>Wrote a multithreaded C++ benchmark measuring file I/O, memory use and network latency across 24 workload configurations, then fixed the slowest transfer stages, raising throughput 32%.</li>
+              <li>Automated three Air Force forms in Python (filled from JSON, rendered to PDF, routed for sign-off by role), saving about 40 hours of work a month.</li>
+              <li>Replaced spreadsheet tracking for 500+ devices with a Power Apps and SharePoint check-out and return system.</li>
             </ul>
             <div class="tags"><span>Python</span><span>C++</span><span>AWS</span><span>S3</span><span>SQL</span></div>
           </article>
@@ -147,9 +147,9 @@
               <span class="job-date">Jan – Apr 2026</span>
             </div>
             <ul>
-              <li>Reduced average patient wait time 40% for 1,200+ telehealth patients with asynchronous REST endpoints, transactional scheduling that prevents double-booking, and database connection pooling.</li>
-              <li>Cut processing latency 35% on SQL and Python ETL pipelines handling 50K+ healthcare records from 12 global regions through composite indexes, query-plan tuning and NumPy vectorization.</li>
-              <li>Improved early risk detection 22% across 800+ patients with a real-time Python telemetry pipeline that extracts sliding-window features and flags at-risk patients with multivariate anomaly detection.</li>
+              <li>Built async REST endpoints and transactional appointment booking (no double-booking) for a telehealth app serving 1,200+ patients.</li>
+              <li>Cut ETL run time 35% on 50K+ patient records from 12 regions by adding composite indexes, fixing slow query plans, and vectorizing transforms in NumPy and pandas.</li>
+              <li>Prototyped real-time anomaly detection on streaming patient vitals in Python using sliding-window features.</li>
             </ul>
             <div class="tags"><span>Python</span><span>SQL</span><span>pandas</span><span>NumPy</span><span>REST</span></div>
           </article>
@@ -162,7 +162,7 @@
               <span class="job-date">May – Aug 2025</span>
             </div>
             <ul>
-              <li>Automated 15+ industrial diagnostic workflows for Coca-Cola and Johnson &amp; Johnson with LLM agents in Python and FastAPI that retrieve equipment context through vector search and act through Model Context Protocol (MCP) tools.</li>
+              <li>Built LLM agents in Python and FastAPI that pull plant-equipment context through embedding search and act through Model Context Protocol (MCP) tools, used in diagnostic workflows for clients including Coca-Cola and Johnson &amp; Johnson.</li>
               <li>Sustained 2,000+ sensor events per second of live MQTT telemetry with a thread-safe producer-consumer pipeline, bounded queues and batched model inference.</li>
               <li>Cut P99 processing latency 38% and raised inference throughput 45% by rewriting hot paths of the Python sensor-processing code as C++ extensions through pybind11.</li>
             </ul>
@@ -217,7 +217,7 @@
             </div>
           </div>
           <div class="case-body">
-            <p class="case-kicker">Systems · C++20</p>
+            <p class="case-kicker">Systems · C++20 · built Apr 2026, rewritten Dec 2026</p>
             <h3>Low-Latency Data Engine</h3>
             <p class="case-lede">A four-stage market-data pipeline (feed, momentum strategy, execution, P&amp;L), each stage on its own thread, handing events over through lock-free SPSC ring buffers built on acquire/release atomics and cache-line padding. The same header-only engine compiles to a 33&nbsp;KB WebAssembly module, so you can benchmark it in your browser.</p>
             <div class="metrics">
@@ -228,6 +228,7 @@
             <ul class="case-points">
               <li>Up to 11.7M events/sec unpinned, 70&nbsp;ns p50 per ring hop between physical cores</li>
               <li>Threaded run matches a single-threaded reference bit for bit; clean under ThreadSanitizer and ASan/UBSan in CI</li>
+              <li>Numbers are from the Dec 2026 rewrite on a shared 4-vCPU CI runner; the repo’s version history shows what changed from v1</li>
               <li>O(1) log-linear histogram records 10M latency samples with no allocation</li>
             </ul>
             <div class="tags"><span>C++20</span><span>Multithreading</span><span>Lock-free</span><span>WebAssembly</span><span>CMake</span><span>GitHub Actions</span></div>
@@ -302,7 +303,7 @@
         </div>
         <div class="skills-grid">
           <div class="skill-group reveal"><h3>Languages</h3><div class="tags tags-strong"><span>Python</span><span>C++</span><span>Java</span><span>SQL</span><span>TypeScript</span><span>JavaScript</span><span>C</span><span>Bash</span></div></div>
-          <div class="skill-group reveal"><h3>Data &amp; ML</h3><div class="tags"><span>pandas</span><span>NumPy</span><span>scikit-learn</span><span>XGBoost</span><span>LightGBM</span><span>PyTorch</span><span>ETL pipelines</span><span>LLM agents</span><span>MCP</span><span>RAG</span><span>Vector search</span></div></div>
+          <div class="skill-group reveal"><h3>Data &amp; ML</h3><div class="tags"><span>pandas</span><span>NumPy</span><span>ETL pipelines</span><span>LLM agents</span><span>MCP</span><span>RAG</span><span>Vector search</span></div></div>
           <div class="skill-group reveal"><h3>Backend &amp; Systems</h3><div class="tags"><span>FastAPI</span><span>Spring Boot</span><span>REST</span><span>gRPC</span><span>Kafka</span><span>Kafka Streams</span><span>Debezium</span><span>PostgreSQL</span><span>Redis</span><span>Multithreading</span><span>Lock-free data structures</span><span>pybind11</span></div></div>
           <div class="skill-group reveal"><h3>Cloud &amp; DevOps</h3><div class="tags"><span>AWS (S3, DataSync)</span><span>Docker</span><span>Kubernetes</span><span>Helm</span><span>Terraform</span><span>GitHub Actions</span><span>Linux</span><span>Git</span><span>CMake</span><span>pytest</span><span>JUnit</span></div></div>
         </div>
@@ -319,16 +320,15 @@
         <div class="edu-grid">
           <div class="card reveal">
             <h3>B.S. Computer Science · B.S. Applied Mathematics</h3>
-            <p class="muted">Expected December 2027 · Major GPA 3.7</p>
-            <p><strong>Coursework:</strong> Data Structures &amp; Algorithms, Operating Systems, Software Engineering, Parallel Secure Programming, Linear Algebra, Discrete Math</p>
+            <p class="muted">Expected December 2027 · GPA 3.6 (Major 3.7)</p>
+            <p><strong>Coursework:</strong> Data Structures &amp; Algorithms, Operating Systems, Software Engineering, Parallel &amp; Secure Programming, Linear Algebra, Discrete Math</p>
             <p><strong>Honors:</strong> Dean's List, Florida Academic Scholars, Vires Scholar, AP Scholar with Distinction, IB Diploma</p>
           </div>
           <div class="card reveal">
             <h3>Code Education Club · E-Board Member</h3>
             <p class="muted">Aug 2024 – Present</p>
             <ul class="plain">
-              <li>Lead technical workshops on data structures, graph traversal, dynamic programming and time and space complexity.</li>
-              <li>Led a club data project that forecast daily patient inflow with 92% accuracy on 5K+ clinic records using XGBoost in Python.</li>
+              <li>Run workshops for club members on data structures, graph algorithms, dynamic programming and complexity analysis.</li>
             </ul>
           </div>
         </div>
